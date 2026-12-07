@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | Hero's Intelligent</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="cart.js" defer></script>
+</head>
+<body class="cart-page-body">
+    <nav>
+        <div class="logo">
+            <div class="logo-icon">◆</div>
+            <span>Hero's Intelligent</span>
+        </div>
+        <div class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="benifits.html">Benefit</a>
+            <a href="robots.html">Robots</a>
+            <a href="blog.html">Blog</a>
+            <a href="drone.html">Drone</a>
+            <a href="login.html" class="login-link">Login</a>
+            <a href="Talk our my team.html" class="cta-button">Talk to our team</a>
+        </div>
+    </nav>
+
+    <main class="cart-page">
+        <section class="cart-header">
+            <p class="eyebrow">Your selection</p>
+            <h1>Your cart, ready for the next step</h1>
+            <p>Review your robotics and drone selections, adjust quantities, and see an illustrative INR total before requesting a final quote.</p>
+        </section>
+
+        <section class="cart-layout" aria-label="Cart items and quote summary">
+            <div class="cart-items-panel">
+                <div class="cart-panel-heading">
+                    <div>
+                        <p class="cart-panel-kicker">Selected products</p>
+                        <h2>Review your list</h2>
+                    </div>
+                    <button class="cart-clear-button" type="button" data-cart-clear disabled>Clear cart</button>
+                </div>
+                <p class="cart-feedback" data-cart-feedback role="status" aria-live="polite" hidden></p>
+                <div class="cart-items" data-cart-items></div>
+                <div class="cart-empty" data-cart-empty hidden>
+                    <span class="cart-empty-icon" aria-hidden="true">+</span>
+                    <h3>Your cart is empty</h3>
+                    <p>Add a robot or drone to build a quote request.</p>
+                    <div class="cart-empty-links">
+                        <a href="robots.html" class="secondary-link">Browse robots</a>
+                        <a href="drone.html" class="secondary-link">Browse drones</a>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="cart-summary">
+                <p class="cart-summary-kicker">Next step</p>
+                <h2>Request a quote</h2>
+                <div class="summary-row">
+                    <span>Items in cart</span>
+                    <strong data-cart-total>0 items</strong>
+                </div>
+                <div class="summary-row">
+                    <span>Selected products</span>
+                    <strong data-cart-products>0 products</strong>
+                </div>
+                <div class="summary-row cart-grand-total-row">
+                    <span>Illustrative total</span>
+                    <strong data-cart-grand-total>₹0</strong>
+                </div>
+                <div class="cart-summary-note">
+                    <span class="cart-summary-note-icon" aria-hidden="true">✓</span>
+                    <p>Prices are illustrative estimates in INR. Final quotes may vary by configuration, taxes, and delivery; no online payment is taken here.</p>
+                </div>
+                <button class="primary-button cart-checkout cart-create-bill" type="button" data-cart-create-bill disabled>Create estimate bill</button>
+                <button class="primary-button cart-checkout" type="button" data-cart-request-quote disabled>Continue to request pricing</button>
+                <a class="cart-continue-link" href="Home.html">Continue exploring</a>
+            </aside>
+        </section>
+    </main>
+    <script src="site.js"></script>
+</body>
+</html>

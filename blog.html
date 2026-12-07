@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ideas &amp; Insights | Hero's Intelligent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">
+            <div class="logo-icon">◆</div>
+            <span>Hero's Intelligent</span>
+        </div>
+        <div class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="benifits.html">Benefit</a>
+            <a href="robots.html">Robots</a>
+            <a href="blog.html" class="active">Blog</a>
+            <a href="drone.html">Drone</a>
+             <a href="login.html" class="login-link">Login</a>
+            <a href="Talk our my team.html" class="cta-button">Talk to our team</a>
+        </div>
+    </nav>
+
+    <!-- Blog Section -->
+    <section class="blog blog-page">
+        <div class="blog-container">
+            <header class="blog-page-heading">
+                <p class="blog-page-kicker">The intelligence briefing / Issue 01</p>
+                <h1 class="blog-title">Ideas shaping <span class="highlight">what's next</span></h1>
+                <p class="blog-page-intro">Fresh perspectives on robotics, aerial technology, and the ideas transforming real-world work.</p>
+            </header>
+
+            <article class="blog-featured">
+                <img src="images for website/Screenshot 2026-09-13 194540.png" alt="AgiBot A2 humanoid robot">
+                <div class="blog-featured-content">
+                    <p class="blog-featured-label"><span></span> Editor's pick / Humanoid robotics</p>
+                    <h2>Meet the next generation of embodied intelligence</h2>
+                    <p>Explore how full-size humanoid platforms are bringing perception, movement, and AI into human-oriented environments.</p>
+                    <a href="robot-7.html" class="blog-featured-link">Discover AgiBot A2 <span aria-hidden="true">→</span></a>
+                </div>
+                <span class="blog-featured-index" aria-hidden="true">01</span>
+            </article>
+
+            <div class="blog-tools">
+                <div class="blog-filter-group" role="group" aria-label="Filter articles by topic">
+                    <button class="blog-filter is-active" type="button" data-filter="all" aria-pressed="true">All stories</button>
+                    <button class="blog-filter" type="button" data-filter="robotics" aria-pressed="false">Robotics</button>
+                    <button class="blog-filter" type="button" data-filter="aerial" aria-pressed="false">Aerial</button>
+                    <button class="blog-filter" type="button" data-filter="industry" aria-pressed="false">Industry</button>
+                </div>
+                <label class="blog-search">
+                    <span class="visually-hidden">Search articles</span>
+                    <span class="blog-search-icon" aria-hidden="true">⌕</span>
+                    <input type="search" id="blog-search-input" placeholder="Search the journal..." autocomplete="off">
+                    <kbd>/</kbd>
+                </label>
+            </div>
+
+            <div class="blog-results-bar">
+                <h2>Latest stories <span aria-hidden="true">/</span></h2>
+                <p id="blog-results-count" aria-live="polite">9 stories</p>
+            </div>
+
+            <div class="blog-grid">
+                <!-- Article Card 1 -->
+                <div class="blog-card" data-category="robotics">
+                    <img src="images for website/Screenshot 2026-09-13 194540.png" alt="Agi Bot A2" class="img-1">
+
+                    <div class="blog-image" style="background-image: url('images%20for%20website/tesla-optimus-humanoid-gen-2-2026.jpeg')"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Robotics</span>
+                        <h3>Agi Bot A2 Robotic</h3>
+                        <p>full-size, bipedal humanoid robot developed by China-based robotics firm AgiBot. It is built on an automotive-grade platform integrated with Embodied AI.</p>
+                        <a href="https://agibot.com" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Article Card 2 -->
+                <div class="blog-card" data-category="robotics">
+                    <img src="images for website/Screenshot 2026-09-13 195335.png" alt="OMRON TM Series" class="img-1">
+                    <div class="blog-image" style="background-image: url('images%20for%20website/tesla-optimus-humanoid-gen-2-2026.jpeg')"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Collaborative robotics</span>
+                        <h3>OMRON TM Series</h3>
+                        <p>A 6-axis collaborative robotic arm designed to safely work alongside humans without requiring protective safety cages.</p>
+                        <a href="https://robotics.omron.com" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Article Card 3 -->
+                <div class="blog-card" data-category="robotics">
+                    <img src="images for website/Screenshot 2026-09-13 202333.png" alt="Optimus by Tesla" class="img-1">
+                    <div class="blog-image" style="background-image: url('images%20for%20website/tesla-optimus-humanoid-gen-2-2026.jpeg')"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Humanoid robotics</span>
+                        <h3>Optimus by tesla</h3>
+                        <p> Optimus is a general-purpose, bipedal humanoid robot powered by advanced artificial intelligence. It is designed to autonomously navigate human environments.</p>
+                        <a href="https://tesla.com" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Article Card 4 -->
+                <div class="blog-card" data-category="industry">
+                    <img src="images for website/Screenshot 2026-09-13 201045.png" alt="Supply Chain Automation" class="img-1">
+                    <div class="blog-image" style="background-image: url('images%20for%20website/tesla-optimus-humanoid-gen-2-2026.jpeg')"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Industry &amp; operations</span>
+                        <h3>Supply Chain Automation</h3>
+                        <p>Understand how automation is optimizing supply chains and reducing operational costs significantly.</p>
+                        <a href="https://dji.com" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Article Card 5 -->
+                <div class="blog-card" data-category="industry">
+                                        <img src="images for website/Screenshot 2026-09-13 194938.png" alt="Industrial IoT Integration" class="img-1">
+                    <div class="blog-image" style="background-image: url('images%20for%20website/tesla-optimus-humanoid-gen-2-2026.jpeg')"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Connected industry</span>
+                        <h3>Industrial IoT Integration</h3>
+                        <p>Delve into how IoT connectivity is enabling smarter, more responsive manufacturing systems.</p>
+                        <a href="https://science.nasa.gov" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Article Card 6 -->
+                <div class="blog-card" data-category="industry">
+                          <img src="images for website/Screenshot 2026-09-13 195553.png" alt="Sustainable Manufacturing" class="img-1">
+                    <div class="blog-image" style="background-image: url('images%20for%20website/tesla-optimus-humanoid-gen-2-2026.jpeg')"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Sustainability</span>
+                        <h3>Sustainable Manufacturing Practices</h3>
+                        <p>Learn about eco-friendly robotics solutions that reduce waste and environmental impact.</p>
+                        <a href="https://robotics.omron.com/products/collaborative-robots/tms-series/" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Article Card 7 -->
+                <div class="blog-card" data-category="robotics">
+                    <img src="images for website/Screenshot 2026-09-13 224127.png" alt="4NE-1 NEURA Robotics" class="img-1">
+                    <div class="blog-image" style="background-image: url('images%20for%20website/tesla-optimus-humanoid-gen-2-2026.jpeg')"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Physical AI</span>
+                        <h3>4NE-1 NEURA Robotics</h3>
+                        <p>You can see the NEURA brand name printed clearly on the chest area of the robot's torso.It uses advanced Physical AI and edge processors developed in collaboration with leading tech partners to safely see</p>
+                        <a href="https://neura-robotics.com/" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Article Card 8 -->
+
+
+                <div class="blog-card" data-category="robotics">
+                    <img src="images for website/Screenshot 2026-09-13 201134.png" alt="Atlas humanoid robot" class="img-1">
+
+                    <div class="blog-image" style="background-image: url('images%20for%20website/tesla-optimus-humanoid-gen-2-2026.jpeg')"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Humanoid robotics</span>
+                        <h3>Atlas humand robot</h3>
+                        <p> It features a distinctive circular LED ring light on its head, an extremely slim chassis, and fully rotational joints designed to handle demanding industrial tasks.</p>
+                        <a href="https://vimeo.com/120135135?turnstile=1.t0Mr5s5nhFqD7piQXgYKO60wAUlWA8KUKN4cHBXcTZfYNl8YBAgHowjwEF_H8gMZYuPQjc7l0oXg8PULC-g0XwXceXIGlrVe4w7bzDNn7UPtJB77e5sVQy_VAyuv0ABxYODdGgevRUxEepq6ysCLVhYlibwYcE79qVzLcLXWnlO-ddVJDLPR059q5tS9H5T8HUXCssrEAwqOSCdZ-R8TJ-GU-Gjphe4qUmEVO4htwp3N_4fu4hKLAPq5RAlSul8OrzJz2tpZi1V0apxseqnd0HudC8DutL85roGraoZ81Po9xfh2xHBNkJKOgeWoLzhieC5Ko4UTZy-pJ50PE4RCy7zzuHtYK5q567Fm9BZD_JeXfErJQW6QdpAnfW5qVi0sfDBGRdJhNC_YYS9WMAv-Irzupkj2IzezuhhcC-mULejdCkteUOHtRMQoU2YYPkTx1ZIAMQ8i13g-rztKwrjNqW0rMRk7NBKDhw9150NfHCy11XTAepDkv3UPhC4XxWJUZN1nk9C_IRfxOknfmEbk6YEmcg8ju5_R7FOPBAi-g-3UwXEEBu1UrSgkR3Bfi24vIQakiNcHQLgz5TXhXpQTPP0GtTfqfMG2KMhMSa5cipQRoyMXQ_C3eAxFm9EyIbhBDmgMWP4SgJG9Qm6WBHPzScwh6N5fZQnuupnh4pJbqUk.QbDRRgSy0gK7VBLDFMndVw.7a30c33b3e85e7821621c87165ed82b37cfeec2ddd8af6ebdcca439143bee48a" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+                 <!-- Article Card 9 -->
+                <div class="blog-card" data-category="aerial">
+                 <img src="images for website/Screenshot 2026-09-13 221901.png" alt="DJI Matrice 300 RTK" class="img-1">
+                    <div class="blog-image" style="background-image: url('images%20for%20website/tesla-optimus-humanoid-gen-2-2026.jpeg')"></div>
+                    <div class="blog-content">
+                        <span class="blog-category">Aerial systems</span>
+                        <h3>Dji matrice 300 RTK</h3>
+                        <p>Built with robust carbon-fiber folding arms, glowing navigational indicator lights on each arm stance, and top-mounted RTK antennas for centimeter-level mapping precision.</p>
+                        <a href="https://djiindiashop.com/?srsltid=AfmBOopOkBXpqD6fJcHwfl8s_3swCuUvICpnMYzJLw28YzfYmGySZ-kT" class="read-more">Read More →</a>
+                    </div>
+                </div>
+
+            </div>
+            <p class="blog-empty-state" id="blog-empty-state" hidden>No stories match that search. Try another keyword or topic.</p>
+        </div>
+    </section>
+    <script>
+        const searchInput = document.getElementById('blog-search-input');
+        const filterButtons = document.querySelectorAll('.blog-filter');
+        const articleCards = Array.from(document.querySelectorAll('.blog-grid .blog-card'));
+        const resultCount = document.getElementById('blog-results-count');
+        const emptyState = document.getElementById('blog-empty-state');
+        let activeFilter = 'all';
+
+        function filterArticles() {
+            const query = searchInput.value.trim().toLowerCase();
+            let visibleCount = 0;
+
+            articleCards.forEach((card) => {
+                const matchesCategory = activeFilter === 'all' || card.dataset.category === activeFilter;
+                const matchesSearch = !query || card.textContent.toLowerCase().includes(query);
+                const isVisible = matchesCategory && matchesSearch;
+                card.hidden = !isVisible;
+                if (isVisible) visibleCount += 1;
+            });
+
+            resultCount.textContent = `${visibleCount} ${visibleCount === 1 ? 'story' : 'stories'}`;
+            emptyState.hidden = visibleCount > 0;
+        }
+
+        filterButtons.forEach((button) => {
+            button.addEventListener('click', () => {
+                activeFilter = button.dataset.filter;
+                filterButtons.forEach((filterButton) => {
+                    const isActive = filterButton === button;
+                    filterButton.classList.toggle('is-active', isActive);
+                    filterButton.setAttribute('aria-pressed', String(isActive));
+                });
+                filterArticles();
+            });
+        });
+
+        searchInput.addEventListener('input', filterArticles);
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === '/' && document.activeElement !== searchInput) {
+                event.preventDefault();
+                searchInput.focus();
+            }
+            if (event.key === 'Escape' && document.activeElement === searchInput) {
+                searchInput.value = '';
+                filterArticles();
+                searchInput.blur();
+            }
+        });
+    </script>
+    <footer class="site-footer"><div class="site-footer-inner"><div class="site-footer-brand"><div class="logo"><div class="logo-icon">→</div><span>Hero's Intelligent</span></div><p>Robotics, drones, and AI-driven solutions for a smarter industrial future.</p></div><div class="site-footer-column"><h3>Explore</h3><a href="Home.html">Home</a><a href="benifits.html">Benefits</a><a href="robots.html">Robots</a><a href="drone.html">Drones</a></div><div class="site-footer-column"><h3>Discover</h3><a href="blog.html">Blog</a><a href="login.html">Login</a><a href="logout.html">Logout</a></div><div class="site-footer-column"><h3>Start a project</h3><p>Have a robotics or automation goal? Our team is ready to help.</p><a href="Talk our my team.html" class="site-footer-cta">Talk to our team</a></div></div><div class="site-footer-bottom">© 2026 Hero's Intelligent. Intelligent systems for real-world progress.</div></footer>
+    <script src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+# Redirect /home or /Home.html to root
+/Home.html   /index.html   200
+/home.html   /index.html   200
+/Home        /index.html   200
+/home        /index.html   200

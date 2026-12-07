@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estimate bill | Hero's Intelligent</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="cart.js" defer></script>
+    <script src="bill.js" defer></script>
+</head>
+<body class="bill-page-body">
+    <nav>
+        <div class="logo"><div class="logo-icon">◆</div><span>Hero's Intelligent</span></div>
+        <div class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="benifits.html">Benefits</a>
+            <a href="robots.html">Robots</a>
+            <a href="blog.html">Blog</a>
+            <a href="drone.html">Drones</a>
+            <a href="cart.html" class="cta-button">Back to cart</a>
+        </div>
+    </nav>
+
+    <main class="bill-page">
+        <header class="bill-page-heading no-print">
+            <div>
+                <p class="eyebrow">Your selection</p>
+                <h1>Review your estimate</h1>
+                <p>Adjust the discount and customer details, then print or save this estimate as a PDF.</p>
+            </div>
+            <div class="bill-page-actions">
+                <a class="bill-secondary-button" href="cart.html">← Back to cart</a>
+                <button class="primary-button bill-print-button" type="button" data-bill-print disabled>Print / Save PDF</button>
+            </div>
+        </header>
+
+        <p class="bill-empty-state" data-bill-empty hidden>
+            Your cart is empty. Add a robot or drone before creating an estimate.
+            <a href="robots.html">Browse products</a>
+        </p>
+
+        <section class="bill-controls no-print" data-bill-controls aria-label="Estimate settings">
+            <div class="bill-control-heading">
+                <p class="bill-kicker">Personalize this estimate</p>
+                <h2>Customer &amp; discount</h2>
+            </div>
+            <div class="bill-control-grid">
+                <label class="bill-field">
+                    <span>Customer name</span>
+                    <input type="text" name="customerName" maxlength="100" placeholder="Customer or company name" data-bill-input="customer-name">
+                </label>
+                <label class="bill-field">
+                    <span>Customer phone</span>
+                    <input type="tel" name="customerPhone" maxlength="30" placeholder="Phone number" data-bill-input="customer-phone">
+                </label>
+                <label class="bill-field bill-field-wide">
+                    <span>Customer address</span>
+                    <textarea name="customerAddress" maxlength="300" rows="2" placeholder="Billing address" data-bill-input="customer-address"></textarea>
+                </label>
+                <label class="bill-field">
+                    <span>Customer email</span>
+                    <input type="email" name="customerEmail" maxlength="120" placeholder="Email address" data-bill-input="customer-email">
+                </label>
+                <label class="bill-field">
+                    <span>Customer GSTIN <span class="bill-optional">(optional)</span></span>
+                    <input type="text" name="customerGstin" maxlength="15" placeholder="GSTIN, if supplied" data-bill-input="customer-gstin">
+                </label>
+                <label class="bill-field">
+                    <span>Discount</span>
+                    <div class="bill-input-suffix">
+                        <input type="number" name="discount" min="0" max="20" step="0.5" value="0" inputmode="decimal" data-bill-discount>
+                        <span>%</span>
+                    </div>
+                    <small>Enter 0–20%. Applied before illustrative GST.</small>
+                </label>
+                <label class="bill-field">
+                    <span>Tax estimate location</span>
+                    <select name="taxLocation" data-bill-tax-location>
+                        <option value="intra">Within Gujarat (CGST + SGST)</option>
+                        <option value="inter">Outside Gujarat (IGST)</option>
+                    </select>
+                    <small>Illustrative 18% only; final tax treatment must be verified.</small>
+                </label>
+            </div>
+            <p class="bill-validation" data-bill-validation role="status" aria-live="polite" hidden></p>
+        </section>
+
+        <article class="invoice-paper" data-invoice-paper hidden aria-label="Estimate invoice">
+            <div class="invoice-topline">
+                <div class="invoice-brand">
+                    <span class="invoice-brand-mark" aria-hidden="true">◆</span>
+                    <div>
+                        <p class="invoice-brand-name">Hero's Intelligent</p>
+                        <p class="invoice-brand-caption">Robotics · Drones · Intelligent systems</p>
+                    </div>
+                </div>
+                <div class="invoice-status">
+                    <span class="invoice-status-badge">Estimate / Pro-forma</span>
+                    <span class="invoice-status-caption">Not a statutory GST tax invoice</span>
+                </div>
+            </div>
+
+            <div class="invoice-business-line">
+                <div>
+                    <h1>ESTIMATE</h1>
+                    <p class="invoice-subtitle">A clear starting point for your next project.</p>
+                </div>
+                <div class="invoice-reference">
+                    <span>Estimate reference</span>
+                    <strong data-bill-reference></strong>
+                    <span>Issue date: <strong data-bill-date></strong></span>
+                    <span>Place of supply: <strong data-bill-place-of-supply></strong></span>
+                </div>
+            </div>
+
+            <div class="invoice-parties">
+                <section class="invoice-party">
+                    <p class="invoice-section-label">Prepared by</p>
+                    <h2>Hero's Intelligent</h2>
+                    <p>Innovation Hub, 24 Robotics Avenue<br>Industrial District, Gujarat, India</p>
+                    <p><strong>Phone:</strong> 9429200488</p>
+                    <p><strong>Email:</strong> hello@herosintelligent.com<br>heetsanchaniya1210@gmail.com</p>
+                    <p><strong>GSTIN:</strong> Not provided</p>
+                </section>
+                <section class="invoice-party invoice-customer">
+                    <p class="invoice-section-label">Estimate prepared for</p>
+                    <h2 data-bill-value="customer-name">Customer name not provided</h2>
+                    <p data-bill-value="customer-address">Billing address not provided</p>
+                    <p><strong>Phone:</strong> <span data-bill-value="customer-phone">Not provided</span></p>
+                    <p><strong>Email:</strong> <span data-bill-value="customer-email">Not provided</span></p>
+                    <p data-customer-gstin-row hidden><strong>Customer GSTIN:</strong> <span data-bill-value="customer-gstin"></span></p>
+                </section>
+            </div>
+
+            <div class="invoice-table-wrap">
+                <table class="invoice-items-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Product / service</th>
+                            <th scope="col">HSN / SAC</th>
+                            <th scope="col">Qty</th>
+                            <th scope="col">Rate</th>
+                            <th scope="col">Discount</th>
+                            <th scope="col">Taxable value</th>
+                            <th scope="col">GST</th>
+                            <th scope="col">Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody data-bill-items></tbody>
+                </table>
+            </div>
+
+            <div class="invoice-lower-grid">
+                <section class="invoice-note-card">
+                    <p class="invoice-section-label">Estimate notes</p>
+                    <p>Product prices, discount, and tax shown are illustrative estimates. Final price, product configuration, applicable HSN/SAC, GST, availability, and delivery terms will be confirmed in a formal quotation.</p>
+                    <p class="invoice-terms">No payment is collected through this estimate. Payment instructions will be provided by Hero's Intelligent after quote confirmation.</p>
+                </section>
+                <section class="invoice-totals" aria-label="Estimate totals">
+                    <div><span>Subtotal</span><strong data-bill-subtotal></strong></div>
+                    <div class="invoice-discount-row"><span>Discount <span data-bill-discount-label>(0%)</span></span><strong data-bill-discount-amount></strong></div>
+                    <div><span>Taxable value</span><strong data-bill-taxable></strong></div>
+                    <div data-bill-cgst-row><span>CGST (illustrative 9%)</span><strong data-bill-cgst></strong></div>
+                    <div data-bill-sgst-row><span>SGST (illustrative 9%)</span><strong data-bill-sgst></strong></div>
+                    <div data-bill-igst-row hidden><span>IGST (illustrative 18%)</span><strong data-bill-igst></strong></div>
+                    <div class="invoice-grand-total"><span>Estimated total</span><strong data-bill-total></strong></div>
+                    <p class="invoice-total-words" data-bill-total-words></p>
+                </section>
+            </div>
+
+            <div class="invoice-bottom-grid">
+                <section class="invoice-qr-panel">
+                    <div data-bill-qr aria-label="QR code for estimate reference"></div>
+                    <div>
+                        <p class="invoice-section-label">Reference QR</p>
+                        <p>Scan for this estimate reference only. This is <strong>not</strong> a payment QR.</p>
+                        <strong class="invoice-qr-reference" data-bill-qr-reference></strong>
+                    </div>
+                </section>
+                <section class="invoice-signatures">
+                    <div><span>Customer acknowledgement</span></div>
+                    <div><span>For Hero's Intelligent</span><strong>Authorized representative</strong></div>
+                </section>
+            </div>
+
+            <footer class="invoice-footer">
+                <strong>Thank you for considering Hero's Intelligent.</strong>
+                <span>Generated electronically · Reference only · Not a tax invoice, receipt, or proof of payment.</span>
+            </footer>
+        </article>
+    </main>
+    <script src="site.js"></script>
+</body>
+</html>

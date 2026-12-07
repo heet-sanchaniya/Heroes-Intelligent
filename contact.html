@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Hero's Intelligent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="contact-page-body">
+    <nav>
+        <div class="logo">
+            <div class="logo-icon">◆</div>
+            <span>Hero's Intelligent</span>
+        </div>
+        <div class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="benifits.html">Benefit</a>
+            <a href="robots.html">Robots</a>
+            <a href="blog.html">Blog</a>
+            <a href="drone.html">Drone</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="contact.html" class="cta-button">Talk to our team</a>
+        </div>
+    </nav>
+
+    <main class="contact-page">
+        <section class="contact-hero">
+            <div class="contact-hero-copy">
+                <p class="eyebrow">Let’s build the future</p>
+                <h1>Talk to our team about robotics, drones, and AI manufacturing.</h1>
+                <p>We help businesses automate workflows, improve efficiency, and deploy intelligent systems tailored to their operation.</p>
+            </div>
+        </section>
+
+        <section class="contact-layout">
+            <div class="contact-info-panel">
+                <div class="contact-card">
+                    <span class="card-label">Office</span>
+                    <h3>Hero's Intelligent</h3>
+                    <p>Innovation Hub, 24 Robotics Avenue<br>Industrial District, Dubai, UAE</p>
+                </div>
+
+                <div class="contact-card">
+                    <span class="card-label">Reach us</span>
+                    <ul>
+                        <li>Email: hello@herosintelligent.com</li>
+                        <li>Phone: +971 4 567 9898</li>
+                        <li>WhatsApp: +971 55 112 3366</li>
+                    </ul>
+                </div>
+
+                <div class="contact-card">
+                    <span class="card-label">Business hours</span>
+                    <p>Monday - Saturday<br>9:00 AM - 7:00 PM</p>
+                </div>
+            </div>
+
+            <div class="contact-form-panel">
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="field-group">
+                            <label for="name">Full name</label>
+                            <input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" minlength="2" maxlength="80" required>
+                        </div>
+                        <div class="field-group">
+                            <label for="email">Email address</label>
+                            <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field-group">
+                            <label for="company">Company</label>
+                            <input id="company" name="company" type="text" placeholder="Your company">
+                        </div>
+                        <div class="field-group">
+                            <label for="interest">Interested in</label>
+                            <select id="interest">
+                                <option>Robotic automation</option>
+                                <option>Drone solutions</option>
+                                <option>AI manufacturing</option>
+                                <option>General inquiry</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="phone">Mobile number <span class="field-optional">(optional)</span></label>
+                        <input id="phone" name="phone" type="tel" placeholder="+971 55 123 4567" autocomplete="tel" inputmode="tel" pattern="[0-9+\(\)\s.\-]{7,20}">
+                    </div>
+
+                    <div class="field-group full-width">
+                        <label for="message">Project details</label>
+                        <textarea id="message" name="message" rows="6" minlength="10" maxlength="2000" placeholder="Tell us about your goals, project scope, and timeline..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="primary-button contact-submit">Send inquiry</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="site.js"></script>
+</body>
+</html>

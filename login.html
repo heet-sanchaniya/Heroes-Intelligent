@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Hero's Intelligent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+    <nav>
+        <div class="logo">
+            <div class="logo-icon">◆</div>
+            <span>Hero's Intelligent</span>
+        </div>
+        <div class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="benifits.html">Benefit</a>
+            <a href="robots.html">Robots</a>
+            <a href="blog.html">Blog</a>
+            <a href="drone.html">Drone</a>
+            <a href="login.html" class="active login-link">Login</a>
+            <a href="Talk our my team.html" class="cta-button">Talk to our team</a>
+        </div>
+    </nav>
+
+    <main class="auth-page-main">
+        <div class="auth-shell">
+            <div class="auth-image-panel">
+                <div class="auth-badge">Welcome back</div>
+                <h2>Powering the future of intelligent manufacturing.</h2>
+                <p>Access your dashboards, robot automation programs, and AI-driven production insights in one place.</p>
+            </div>
+
+            <div class="auth-card">
+                <div class="auth-header">
+                    <div class="logo-icon">◆</div>
+                    <h3>Login</h3>
+                </div>
+                <p class="auth-subtitle">Demo mode: credentials are not verified or stored. Enter a password with at least 8 characters.</p>
+
+                <form class="auth-form" data-form-kind="login">
+                    <label>
+                        Email address
+                        <input type="email" name="email" placeholder="name@example.com" autocomplete="email" required />
+                    </label>
+
+                    <label>
+                        Password
+                        <input type="password" name="password" placeholder="Enter your password" autocomplete="current-password" minlength="8" maxlength="128" data-password required />
+                    </label>
+
+                    <div class="auth-actions">
+                        <label class="auth-remember">
+                            <input type="checkbox" />
+                            Remember me
+                        </label>
+                        <a href="#" class="auth-link">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="primary-button auth-submit">Login</button>
+
+                    <div class="auth-divider">or</div>
+                    <a href="Home.html" class="secondary-button">Back to home</a>
+                    <p class="auth-register-prompt">New here? <a href="register.html" class="auth-link">Create an account</a></p>
+                </form>
+
+                <div class="auth-session-notice" data-active-session hidden>
+                    <p role="status">You are already signed in. Log out to switch to another account.</p>
+                    <a href="logout.html" class="primary-button auth-submit">Log out</a>
+                    <a href="Home.html" class="secondary-button">Continue to website</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="site.js"></script>
+</body>
+</html>

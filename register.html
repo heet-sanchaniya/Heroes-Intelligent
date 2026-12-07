@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create an account | Hero's Intelligent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+    <nav>
+        <div class="logo">
+            <div class="logo-icon">◆</div>
+            <span>Hero's Intelligent</span>
+        </div>
+        <div class="nav-links">
+            <a href="Home.html">Home</a>
+            <a href="benifits.html">Benefit</a>
+            <a href="robots.html">Robots</a>
+            <a href="blog.html">Blog</a>
+            <a href="drone.html">Drone</a>
+            <a href="login.html" class="login-link">Login</a>
+            <a href="Talk our my team.html" class="cta-button">Talk to our team</a>
+        </div>
+    </nav>
+
+    <main class="auth-page-main">
+        <div class="auth-shell">
+            <div class="auth-image-panel">
+                <div class="auth-badge">Join us</div>
+                <h2>Make room for intelligent work.</h2>
+                <p>Create an account profile to get started. Account creation is not connected to a registration service yet.</p>
+            </div>
+
+            <div class="auth-card">
+                <div class="auth-header">
+                    <div class="logo-icon">◆</div>
+                    <h3>Create account</h3>
+                </div>
+                <p class="auth-subtitle">Enter your details to create your profile</p>
+
+                <form class="auth-form" data-form-kind="register">
+                    <label>
+                        Full name
+                        <input type="text" name="name" placeholder="Your full name" autocomplete="name" minlength="2" maxlength="80" required>
+                    </label>
+
+                    <label>
+                        Email address
+                        <input type="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+                    </label>
+
+                    <label>
+                        Mobile number
+                        <input type="tel" name="phone" placeholder="+971 55 123 4567" autocomplete="tel" inputmode="tel" pattern="[0-9+\(\)\s.\-]{7,20}" required>
+                    </label>
+
+                    <label>
+                        Password
+                        <input type="password" name="password" placeholder="Create a password" autocomplete="new-password" minlength="8" maxlength="128" data-password required>
+                    </label>
+                    <p class="password-hint">Use at least 8 characters.</p>
+
+                    <label>
+                        Confirm password
+                        <input type="password" name="password-confirm" placeholder="Enter your password again" autocomplete="new-password" data-password-confirm required>
+                    </label>
+
+                    <button type="submit" class="primary-button auth-submit">Create account</button>
+                    <p class="auth-register-prompt">Already registered? <a href="login.html" class="auth-link">Login</a></p>
+                    <a href="Home.html" class="secondary-button">Back to home</a>
+                </form>
+            </div>
+        </div>
+    </main>
+    <script src="site.js"></script>
+</body>
+</html>
